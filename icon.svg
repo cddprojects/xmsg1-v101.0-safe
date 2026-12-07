@@ -7,6 +7,7 @@
   <rect width="48" height="48" rx="14" fill="#2d3fa6"/>
   <g clip-path="url(#sky)">
     <circle cx="24" cy="22" r="13" fill="#f6dc8c"/>
-    <path fill="#14182e" d="M8 30.5 17 22.2 23.4 27.2 32 16.8 40 30.5V44H8Z"/>
+    <path fill="#14182e" d="M8 33 17 25.5 23 30 33 24 40 31.5V44H8Z"/>
+    <path d="M24 13.5V21H29.5" fill="none" stroke="#14182e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>
