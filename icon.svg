@@ -1,13 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <defs>
-    <clipPath id="sky">
-      <circle cx="24" cy="22" r="13"/>
-    </clipPath>
-  </defs>
   <rect width="48" height="48" rx="14" fill="#2d3fa6"/>
-  <g clip-path="url(#sky)">
-    <circle cx="24" cy="22" r="13" fill="#f6dc8c"/>
-    <path fill="#14182e" d="M8 33 17 25.5 23 30 33 24 40 31.5V44H8Z"/>
-    <path d="M24 13.5V21H29.5" fill="none" stroke="#14182e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
+  <circle cx="24" cy="16.5" r="5.2" fill="#f6dc8c"/>
+  <circle cx="14.8" cy="20.2" r="4.3" fill="#f7f8fc"/>
+  <circle cx="33.2" cy="20.2" r="4.3" fill="#f7f8fc"/>
+  <path fill="#f7f8fc" d="M8.8 37.2c.4-6.2 4.3-9.4 8.6-9.4 2.4 0 4.3.9 5.5 2.2 1.2-1.3 3.1-2.2 5.5-2.2 4.3 0 8.2 3.2 8.6 9.4H8.8Z"/>
+  <path fill="#f6dc8c" d="M18.2 37.2c.3-4.4 2.8-6.6 5.8-6.6s5.5 2.2 5.8 6.6H18.2Z"/>
 </svg>
