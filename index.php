@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A free guide for job seekers in Singapore: how to search for part-time work-from-home roles, check the details of a role properly, and spot job scams before you share your personal information.">
   <meta name="theme-color" content="#2d3fa6">
-  <title>Part-Time Work-from-Home Jobs in Singapore: A Free Guide | Role Huddle</title>
-  <link rel="canonical" href="https://rolehuddle.com/">
+  <title>Part-Time Work-from-Home Jobs in Singapore: A Free Guide | Find Nect</title>
+  <link rel="canonical" href="https://findnect.com/">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="sg-style.css">
 </head>
@@ -23,7 +23,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#main">
         <img src="icon.svg" width="34" height="34" alt="">
-        Role Huddle <small>SG</small>
+        Find Nect <small>SG</small>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#options">Options</a>
@@ -234,7 +234,7 @@
         </div>
         <div class="faq-list">
           <details>
-            <summary>Is Role Huddle a job board or recruitment agency?</summary>
+            <summary>Is Find Nect a job board or recruitment agency?</summary>
             <p>No. We publish educational guides only. We do not list jobs, recruit, or place candidates, and we are not affiliated with any government agency, employer or recruiter.</p>
           </details>
           <details>
@@ -299,12 +299,12 @@
       <div>
         <a class="brand" href="#main">
           <img src="icon.svg" width="34" height="34" alt="">
-          Role Huddle <small>SG</small>
+          Find Nect <small>SG</small>
         </a>
-        <p class="disclaimer">Role Huddle is an independent educational resource for job seekers in Singapore. We do not list jobs, recruit or place candidates, and we are not affiliated with any government agency, employer or recruiter. The information here is general guidance, last checked in November 2026, and may change. Please refer to the official sources linked on this page.</p>
+        <p class="disclaimer">Find Nect is an independent educational resource for job seekers in Singapore. We do not list jobs, recruit or place candidates, and we are not affiliated with any government agency, employer or recruiter. The information here is general guidance, last checked in November 2026, and may change. Please refer to the official sources linked on this page.</p>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 Role Huddle. All rights reserved.</p>
+        <p>© 2026 Find Nect. All rights reserved.</p>
         <div class="footer-links">
           <a href="privacy-policy/">Privacy policy</a>
           <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
